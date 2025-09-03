@@ -1,13 +1,30 @@
-<<<<<<< HEAD
-# pokemon-comparison-and-battle-simulator
-=======
-# React + Vite
+# Pokémon Comparison and Battle Simulator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web application built with React and Vite that allows users to compare two Pokémon, view their stats, and simulate a simple battle between them. The app fetches real Pokémon data from the [PokeAPI](https://pokeapi.co/), displays a gallery of Pokémon, and provides search suggestions for quick selection.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
->>>>>>> c51dbd2 (first commit)
+- **Pokémon Gallery:** Browse a rotating selection of Pokémon with images.
+- **Search & Suggestions:** Quickly find Pokémon by name with live suggestions.
+- **Comparison:** Compare two Pokémon side-by-side, including stats, abilities, height, and weight.
+- **Battle Simulation:** Simulate a simple turn-based battle between the selected Pokémon.
+- **Responsive Design:** Clean, modern UI styled with Tailwind CSS.
 
+## Demo
+
+![App Screenshot](public/pokeball.png)  
+*Replace with an actual screenshot of your app UI.*
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (v16 or newer recommended)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+
+### Installation
+
+1. **Clone the repository:**
+   ```sh
+   git clone https://github.com/your-username/pokemon-comparison-and-battle-simulator.git
+   cd pokemon-comparison-and-battle-simulator
