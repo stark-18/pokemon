@@ -28,3 +28,57 @@ A web application built with React and Vite that allows users to compare two Pok
    ```sh
    git clone https://github.com/your-username/pokemon-comparison-and-battle-simulator.git
    cd pokemon-comparison-and-battle-simulator
+2. **Install dependencies:**
+   npm install
+   # or
+   yarn install
+3. **Start the development server:**
+   npm run dev
+   # or
+   yarn dev
+4. **Open http://localhost:5173 in your browser.**
+
+### Build for Production
+npm run build
+# or
+yarn build
+
+### Preview Production Build
+npm run preview
+# or
+yarn preview
+
+### Project Structure
+.
+├── public/                # Static assets (images, icons)
+├── src/
+│   ├── [App.jsx](http://_vscodecontentref_/0)            # Main React component
+│   ├── [main.jsx](http://_vscodecontentref_/1)           # Entry point
+│   ├── [index.css](http://_vscodecontentref_/2)          # Tailwind CSS imports
+│   └── assets/            # Additional assets
+├── [index.html](http://_vscodecontentref_/3)             # HTML template
+├── [tailwind.config.js](http://_vscodecontentref_/4)     # Tailwind CSS config
+├── [postcss.config.js](http://_vscodecontentref_/5)      # PostCSS config
+├── [package.json](http://_vscodecontentref_/6)           # Project metadata and scripts
+└── [README.md](http://_vscodecontentref_/7)              # Project documentation
+
+### Technologies Used
+1. React
+2. Vite
+3. Tailwind CSS
+4. PokeAPI
+
+
+### Contributing
+Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
+
+### License
+MIT
+Add a LICENSE file if you haven't already.
+
+### Acknowledgements
+PokeAPI for Pokémon data and images.
+Vite for fast development tooling.
+Tailwind CSS for utility-first styling.
+Made with ❤️ by stark-18
+   
